@@ -2,6 +2,8 @@
 
 ## You have stumbled across my tavern
 
-### You must pay a fine of 30 shekels to continue 
+### You must pay a fine of 30 coins to continue 
+
+#### Otherwise you will be prosecuted by the loyal guards
 
 
